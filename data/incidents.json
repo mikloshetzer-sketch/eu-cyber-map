@@ -1,5 +1,33 @@
 [
   {
+    "id": "f060b9a3b401d729",
+    "title": "Kwetsbaarheid verholpen in Siemens Mendix OIDC Provider",
+    "type": "Vulnerability",
+    "record_type": "advisory",
+    "date": "2026-11-30",
+    "country": "NL",
+    "source_type": "Gov",
+    "source_name": "NCSC-NL",
+    "source_url": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0528.json",
+    "confidence": "Med",
+    "generated": true,
+    "scope": "Netherlands"
+  },
+  {
+    "id": "5191dc1401bf3bc7",
+    "title": "Kwetsbaarheden verholpen in SEPPmail Secure Email Gateway",
+    "type": "Vulnerability",
+    "record_type": "advisory",
+    "date": "2026-11-30",
+    "country": "NL",
+    "source_type": "Gov",
+    "source_name": "NCSC-NL",
+    "source_url": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0527.json",
+    "confidence": "High",
+    "generated": true,
+    "scope": "Netherlands"
+  },
+  {
     "id": "e246d3bba1df2e16",
     "title": "Kwetsbaarheden verholpen in GeoServer",
     "type": "Vulnerability",

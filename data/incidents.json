@@ -1,5 +1,18 @@
 [
   {
+    "id": "1960b3d2f5826406",
+    "title": "Cyber Brief 26-12 - November 2026",
+    "type": "Other",
+    "record_type": "incident",
+    "date": "2026-12-01",
+    "source_type": "CERT",
+    "source_name": "CERT-EU",
+    "source_url": "https://cert.europa.eu/publications/threat-intelligence/cb26-12/",
+    "confidence": "Med",
+    "generated": true,
+    "scope": "EU institutions"
+  },
+  {
     "id": "f060b9a3b401d729",
     "title": "Kwetsbaarheid verholpen in Siemens Mendix OIDC Provider",
     "type": "Vulnerability",

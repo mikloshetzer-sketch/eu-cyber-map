@@ -1,5 +1,19 @@
 [
   {
+    "id": "f09e4f4d4ceecd58",
+    "title": "Kwetsbaarheid verholpen in Joomla",
+    "type": "Vulnerability",
+    "record_type": "advisory",
+    "date": "2026-12-03",
+    "country": "NL",
+    "source_type": "Gov",
+    "source_name": "NCSC-NL",
+    "source_url": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0529.json",
+    "confidence": "Med",
+    "generated": true,
+    "scope": "Netherlands"
+  },
+  {
     "id": "1960b3d2f5826406",
     "title": "Cyber Brief 26-12 - November 2026",
     "type": "Other",

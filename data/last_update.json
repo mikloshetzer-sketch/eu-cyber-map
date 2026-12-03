@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-02T02:09:11.006620Z",
+  "updated_at": "2026-12-03T07:03:30.751834Z",
   "auto_raw_count": 140,
   "auto_clean_count": 140,
-  "total_count": 585,
+  "total_count": 586,
   "record_type_counts": {
-    "incident": 18,
-    "advisory": 567
+    "advisory": 568,
+    "incident": 18
   },
   "logs_tail": [
     "[cert-eu-security-advisories] GET https://cert.europa.eu/publications/security-advisories-rss",

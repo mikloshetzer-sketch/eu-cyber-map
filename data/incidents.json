@@ -1,5 +1,33 @@
 [
   {
+    "id": "52aab7b4f3c5ed8e",
+    "title": "Kwetsbaarheden verholpen in Zimbra Collaboration Suite",
+    "type": "Vulnerability",
+    "record_type": "advisory",
+    "date": "2026-12-04",
+    "country": "NL",
+    "source_type": "Gov",
+    "source_name": "NCSC-NL",
+    "source_url": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0531.json",
+    "confidence": "High",
+    "generated": true,
+    "scope": "Netherlands"
+  },
+  {
+    "id": "075be694199a1cbc",
+    "title": "Kwetsbaarheden verholpen in Google Android",
+    "type": "DataLeak",
+    "record_type": "advisory",
+    "date": "2026-12-04",
+    "country": "NL",
+    "source_type": "Gov",
+    "source_name": "NCSC-NL",
+    "source_url": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0530.json",
+    "confidence": "High",
+    "generated": true,
+    "scope": "Netherlands"
+  },
+  {
     "id": "f09e4f4d4ceecd58",
     "title": "Kwetsbaarheid verholpen in Joomla",
     "type": "Vulnerability",

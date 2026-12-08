@@ -1,5 +1,47 @@
 [
   {
+    "id": "a964da8f1ae1f9d3",
+    "title": "Kwetsbaarheden verholpen in SAP-producten door SAP",
+    "type": "Vulnerability",
+    "record_type": "advisory",
+    "date": "2026-12-08",
+    "country": "NL",
+    "source_type": "Gov",
+    "source_name": "NCSC-NL",
+    "source_url": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0538.json",
+    "confidence": "High",
+    "generated": true,
+    "scope": "Netherlands"
+  },
+  {
+    "id": "f0b1b37b6a8fa23f",
+    "title": "Kwetsbaarheden verholpen in Siemens producten",
+    "type": "Vulnerability",
+    "record_type": "advisory",
+    "date": "2026-12-08",
+    "country": "NL",
+    "source_type": "Gov",
+    "source_name": "NCSC-NL",
+    "source_url": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0537.json",
+    "confidence": "High",
+    "generated": true,
+    "scope": "Netherlands"
+  },
+  {
+    "id": "27aa1ecc4a66c6bd",
+    "title": "Kwetsbaarheden verholpen in Microsoft Exchange Server",
+    "type": "Vulnerability",
+    "record_type": "advisory",
+    "date": "2026-12-08",
+    "country": "NL",
+    "source_type": "Gov",
+    "source_name": "NCSC-NL",
+    "source_url": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0536.json",
+    "confidence": "High",
+    "generated": true,
+    "scope": "Netherlands"
+  },
+  {
     "id": "2a3c976e0465929b",
     "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
     "type": "Vulnerability",

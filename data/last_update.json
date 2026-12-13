@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T22:00:33.799901Z",
-  "auto_raw_count": 140,
-  "auto_clean_count": 140,
+  "updated_at": "2026-12-13T21:24:08.553089Z",
+  "auto_raw_count": 139,
+  "auto_clean_count": 139,
   "total_count": 627,
   "record_type_counts": {
     "advisory": 609,
@@ -22,6 +22,7 @@
     "[ncsc-nl-csaf] found 60 json docs in 2026",
     "[ncsc-nl-csaf] GET index https://advisories.ncsc.nl/csaf/v2/2025",
     "[ncsc-nl-csaf] found 60 json docs in 2025",
-    "[ncsc-nl-csaf] final items=120"
+    "[ncsc-nl-csaf] ERROR doc fetch failed https://advisories.ncsc.nl/csaf/v2/2025/ncsc-2025-0354.json: 504 Server Error: Gateway Time-out for url: https://advisories.ncsc.nl/csaf/v2/2025/ncsc-2025-0354.json",
+    "[ncsc-nl-csaf] final items=119"
   ]
 }

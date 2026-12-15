@@ -1,5 +1,19 @@
 [
   {
+    "id": "15ec569465da118e",
+    "title": "Kwetsbaarheden verholpen in Citrix NetScaler Console en NetScaler Console Agent",
+    "type": "Vulnerability",
+    "record_type": "advisory",
+    "date": "2026-12-15",
+    "country": "NL",
+    "source_type": "Gov",
+    "source_name": "NCSC-NL",
+    "source_url": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0566.json",
+    "confidence": "Med",
+    "generated": true,
+    "scope": "Netherlands"
+  },
+  {
     "id": "4cb7609e75e516ef",
     "title": "Kwetsbaarheden verholpen in GitLab Enterprise Edition door GitLab",
     "type": "Vulnerability",

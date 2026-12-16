@@ -1,5 +1,33 @@
 [
   {
+    "id": "0141feabdec82c18",
+    "title": "Kwetsbaarheden verholpen in Trellix HX Console",
+    "type": "Vulnerability",
+    "record_type": "advisory",
+    "date": "2026-12-16",
+    "country": "NL",
+    "source_type": "Gov",
+    "source_name": "NCSC-NL",
+    "source_url": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0568.json",
+    "confidence": "Med",
+    "generated": true,
+    "scope": "Netherlands"
+  },
+  {
+    "id": "691d5e5941d9aa7c",
+    "title": "Kwetsbaarheden verholpen in HPE Networking Fabric Composer",
+    "type": "Vulnerability",
+    "record_type": "advisory",
+    "date": "2026-12-16",
+    "country": "NL",
+    "source_type": "Gov",
+    "source_name": "NCSC-NL",
+    "source_url": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0567.json",
+    "confidence": "High",
+    "generated": true,
+    "scope": "Netherlands"
+  },
+  {
     "id": "15ec569465da118e",
     "title": "Kwetsbaarheden verholpen in Citrix NetScaler Console en NetScaler Console Agent",
     "type": "Vulnerability",

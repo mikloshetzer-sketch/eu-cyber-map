@@ -1,5 +1,19 @@
 [
   {
+    "id": "3e6ddc3fcfe1ec0a",
+    "title": "Kwetsbaarheden verholpen in Mitel MiCollab",
+    "type": "Vulnerability",
+    "record_type": "advisory",
+    "date": "2026-12-20",
+    "country": "NL",
+    "source_type": "Gov",
+    "source_name": "NCSC-NL",
+    "source_url": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0594.json",
+    "confidence": "High",
+    "generated": true,
+    "scope": "Netherlands"
+  },
+  {
     "id": "8b9a2b099a0e204f",
     "title": "Kwetsbaarheid verholpen in Keycloak ",
     "type": "Vulnerability",

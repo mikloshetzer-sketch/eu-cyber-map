@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T11:56:54.489847Z",
+  "updated_at": "2026-12-20T12:03:31.670401Z",
   "auto_raw_count": 120,
   "auto_clean_count": 120,
-  "total_count": 657,
+  "total_count": 658,
   "record_type_counts": {
-    "advisory": 639,
+    "advisory": 640,
     "incident": 18
   },
   "logs_tail": [
@@ -12,13 +12,13 @@
     "[cert-eu-security-advisories]  -> status 502",
     "[cert-eu-security-advisories] Primary failed; trying fallback...",
     "[cert-eu-security-advisories] GET https://cow-prod-www-v3.azurewebsites.net/publications/security-advisories-rss",
-    "[cert-eu-security-advisories]  -> status 500",
+    "[cert-eu-security-advisories]  -> status 503",
     "[cert-eu-security-advisories] ERROR: feed not fetched/parsed (skipping)",
     "[cert-eu-threat-intelligence] GET https://cert.europa.eu/publications/threat-intelligence-rss",
     "[cert-eu-threat-intelligence]  -> status 502",
     "[cert-eu-threat-intelligence] Primary failed; trying fallback...",
     "[cert-eu-threat-intelligence] GET https://cow-prod-www-v3.azurewebsites.net/publications/threat-intelligence-rss",
-    "[cert-eu-threat-intelligence]  -> status 500",
+    "[cert-eu-threat-intelligence]  -> status 503",
     "[cert-eu-threat-intelligence] ERROR: feed not fetched/parsed (skipping)",
     "[ccb-belgium-advisories] GET https://ccb.belgium.be/en/rss.xml",
     "[ccb-belgium-advisories]  -> status 404",

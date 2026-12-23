@@ -1,5 +1,33 @@
 [
   {
+    "id": "720c2b53fd0fa72d",
+    "title": "Kwetsbaarheden verholpen in Adobe Photoshop",
+    "type": "Vulnerability",
+    "record_type": "advisory",
+    "date": "2026-12-23",
+    "country": "NL",
+    "source_type": "Gov",
+    "source_name": "NCSC-NL",
+    "source_url": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0596.json",
+    "confidence": "Med",
+    "generated": true,
+    "scope": "Netherlands"
+  },
+  {
+    "id": "625ebdbf3c31ab98",
+    "title": "Kwetsbaarheden verholpen in  Adobe Experience Manager en Adobe Experience Manager Forms ",
+    "type": "Vulnerability",
+    "record_type": "advisory",
+    "date": "2026-12-23",
+    "country": "NL",
+    "source_type": "Gov",
+    "source_name": "NCSC-NL",
+    "source_url": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0595.json",
+    "confidence": "High",
+    "generated": true,
+    "scope": "Netherlands"
+  },
+  {
     "id": "3e6ddc3fcfe1ec0a",
     "title": "Kwetsbaarheden verholpen in Mitel MiCollab",
     "type": "Vulnerability",

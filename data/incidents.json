@@ -1,5 +1,33 @@
 [
   {
+    "id": "f0033333831e79dd",
+    "title": "kwetsbaarheden verholpen in HaloPSA",
+    "type": "Vulnerability",
+    "record_type": "advisory",
+    "date": "2026-12-29",
+    "country": "NL",
+    "source_type": "Gov",
+    "source_name": "NCSC-NL",
+    "source_url": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0602.json",
+    "confidence": "High",
+    "generated": true,
+    "scope": "Netherlands"
+  },
+  {
+    "id": "f748a7e46fffb37f",
+    "title": "Kwetsbaarheden verholpen in PaperCut MF/NG door PaperCut",
+    "type": "Vulnerability",
+    "record_type": "advisory",
+    "date": "2026-12-29",
+    "country": "NL",
+    "source_type": "Gov",
+    "source_name": "NCSC-NL",
+    "source_url": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0601.json",
+    "confidence": "Med",
+    "generated": true,
+    "scope": "Netherlands"
+  },
+  {
     "id": "18fd8d4662a4fb24",
     "title": "Kwetsbaarheden verholpen in IBM Langflow OSS",
     "type": "Vulnerability",

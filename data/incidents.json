@@ -1,5 +1,19 @@
 [
   {
+    "id": "f71678e648322d55",
+    "title": "Kwetsbaarheden verholpen in UniFi OS van Ubiquiti",
+    "type": "Vulnerability",
+    "record_type": "advisory",
+    "date": "2026-12-31",
+    "country": "NL",
+    "source_type": "Gov",
+    "source_name": "NCSC-NL",
+    "source_url": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0603.json",
+    "confidence": "High",
+    "generated": true,
+    "scope": "Netherlands"
+  },
+  {
     "id": "f0033333831e79dd",
     "title": "kwetsbaarheden verholpen in HaloPSA",
     "type": "Vulnerability",

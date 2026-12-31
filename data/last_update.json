@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30T14:11:22.290979Z",
+  "updated_at": "2026-12-31T14:24:10.577029Z",
   "auto_raw_count": 140,
   "auto_clean_count": 140,
-  "total_count": 666,
+  "total_count": 667,
   "record_type_counts": {
-    "advisory": 648,
+    "advisory": 649,
     "incident": 18
   },
   "logs_tail": [

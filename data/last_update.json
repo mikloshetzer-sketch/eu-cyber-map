@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T14:24:10.577029Z",
-  "auto_raw_count": 140,
-  "auto_clean_count": 140,
+  "updated_at": "2027-01-01T14:52:46.611614Z",
+  "auto_raw_count": 80,
+  "auto_clean_count": 80,
   "total_count": 667,
   "record_type_counts": {
     "advisory": 649,
@@ -18,10 +18,10 @@
     "[ncsc-ireland-alerts] GET https://www.ncsc.gov.ie/rss.xml",
     "[ncsc-ireland-alerts]  -> status 404",
     "[ncsc-ireland-alerts] ERROR: feed not fetched/parsed (skipping)",
+    "[ncsc-nl-csaf] GET index https://advisories.ncsc.nl/csaf/v2/2027",
+    "[ncsc-nl-csaf] ERROR index fetch failed for 2027: 404 Client Error: The requested content does not exist. for url: https://advisories.ncsc.nl/csaf/v2/2027",
     "[ncsc-nl-csaf] GET index https://advisories.ncsc.nl/csaf/v2/2026",
     "[ncsc-nl-csaf] found 60 json docs in 2026",
-    "[ncsc-nl-csaf] GET index https://advisories.ncsc.nl/csaf/v2/2025",
-    "[ncsc-nl-csaf] found 60 json docs in 2025",
-    "[ncsc-nl-csaf] final items=120"
+    "[ncsc-nl-csaf] final items=60"
   ]
 }
